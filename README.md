@@ -6,7 +6,8 @@ A responsive front-end reproduction of the **Sigeris SARL** showcase website, bu
 
 ## Live Demo
 - ## Live Demo
-- [View live site](https://matchimvanel-gif.github.io/Replique_SIGERIS_SARL/)
+- [View live site](https://matchimvanel-gif.github.io/Replique_SIGERIS_SARL/html/) 
+
 
 
 ## Built With
